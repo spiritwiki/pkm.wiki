@@ -6,7 +6,7 @@
 
     [C/C++](wiki/ccpp.md "C/C++")
 
-    [Python](Python.md "Python")
+    [Python](Python "Python")
 
 - 数据挖掘与机器学习：
 
