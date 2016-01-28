@@ -4,6 +4,6 @@
 
 ## 读书笔记
 
-    [编写可读代码的艺术](WriteReadableCode)
+[编写可读代码的艺术](WriteReadableCode)
 
 ## 感想
