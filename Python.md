@@ -4,6 +4,8 @@ Python是一门解释语言，库非常丰富，号称“自动包含电池”�
 
 ### Python语言知识
 
+- [Python语言原理实践 -- import](https://www.zybuluo.com/spiritnotes/note/278792)
+
 ### Python库学习
 
 - [jieba](wiki/python/jieba.md "jieba") : 中文分词库
