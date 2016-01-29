@@ -7,6 +7,7 @@ Python是一门解释语言，库非常丰富，号称“自动包含电池”�
 - Python实践学习语言知识系列，通过代码示例来研究Python的语言原理
    - [Python语言实践分析 -- import](https://www.zybuluo.com/spiritnotes/note/278792)
    - [Python语言实践分析 -- super函数](https://www.zybuluo.com/spiritnotes/note/278830)
+   - [Python语言实践分析 -- reload流程](https://www.zybuluo.com/spiritnotes/note/279318)
 
 ### Python库学习
 
