@@ -19,4 +19,4 @@ Python是一门解释语言，库非常丰富，号称“自动包含电池”�
 ### 编程规范
 
 ### 读书笔记
-- [《编写高质量代码 - 改善Python程序的91个建议》](Python91suggestions)
+- [《编写高质量代码 - 改善Python程序的91个建议》](https://www.zybuluo.com/spiritnotes/note/278856)
