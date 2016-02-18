@@ -11,10 +11,15 @@ Python是一种面向对象、解释型计算机程序设计语言，由Guido va
    - [Python语言实践分析 -- 包导入](https://www.zybuluo.com/spiritnotes/note/279492)
    - [Python语言实践分析 -- 默认参数](https://www.zybuluo.com/spiritnotes/note/280090)
    - [Python语言实践分析 -- With语句](https://www.zybuluo.com/spiritnotes/note/280067)
+   - [Python语言实践分析 -- 闭包](https://www.zybuluo.com/spiritnotes/note/288614)
 
-#### Python库学习
+#### Python库
 
 - [jieba](wiki/python/jieba.md "jieba") : 中文分词库
+
+- [snowballstemmer]()
+- [sh]():允许你将shell命令作为函数导入到Python
+- [fuzzywuzzy]():模糊字符串匹配库，可以实现如字符串比较比率、令牌比率，以及许多其他匹配指标等工作，对于创造特征向量 （feature vectors）或匹配不同数据库中的记录特别有用
 
 #### 编程惯用法
 
