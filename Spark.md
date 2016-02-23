@@ -1,11 +1,11 @@
 #### 简介
 
 #### 读书笔记
-- [《Spark机器学习》](https://www.zybuluo.com/spiritnotes/note/289711)（Nick Pentreath，Machine Learning with Spark）  
+- [《Spark机器学习》](https://www.zybuluo.com/spiritnotes/note/292430)（Nick Pentreath，Machine Learning with Spark）  
 
   主要介绍如何借助Spark、Mlib以及其他常见的免费机器学习和数据分析套件来创建一个有用的机器学习系统。
 
-- [《Spark快速大数据分析》]()（Holden Karau...，Learning Spark：Lightning-fast Data Analysis）
+- [《Spark快速大数据分析》](https://www.zybuluo.com/spiritnotes/note/289711)（Holden Karau...，Learning Spark：Lightning-fast Data Analysis）
 
   主要介绍Spark的基础知识、Spark Shell、Spark API、Spark集群应用以及Spark提供的更高层的程序库支持（SQL、MLlib）。
 
