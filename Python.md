@@ -25,7 +25,11 @@ Python是一种面向对象、解释型计算机程序设计语言，由Guido va
 
 - [文件读写]
 
+
 #### 编程规范
 
 #### 读书笔记
 - [《编写高质量代码 - 改善Python程序的91个建议》](https://www.zybuluo.com/spiritnotes/note/278856)
+
+#### 博文阅读
+- [好东西传送门推送文章](https://www.zybuluo.com/spiritnotes/note/292956)
