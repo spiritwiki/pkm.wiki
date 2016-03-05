@@ -1,7 +1,9 @@
+---
 ![Scikit-pic](http://scikit-learn.org/dev/_static/ml_map.png)
 
 
 #### 博文学习
+---
 - [scikit-learn-intro](https://www.zybuluo.com/spiritnotes/note/295369)
 
 - [An example machine learning notebook](https://www.zybuluo.com/spiritnotes/note/295413)
